@@ -1,3 +1,5 @@
+import type { Banca } from './Banca';
+
 export type PapelMembro = 'PRESIDENTE' | 'AVALIADOR' | 'SUPLENTE';
 export type StatusConvite = 'PENDENTE' | 'ACEITO' | 'RECUSADO';
 
@@ -12,7 +14,10 @@ export interface MembroBanca {
 
 export type NovoMembroBanca = Omit<MembroBanca, 'id'>;
 
-// Titulares são todos menos o suplente (só eles entram na média)
+export interface MembroComBanca extends MembroBanca {
+  banca: Banca;
+}
+
 export function ehTitular(membro: MembroBanca): boolean {
   return membro.papel !== 'SUPLENTE';
 }

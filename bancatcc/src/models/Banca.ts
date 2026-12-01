@@ -1,3 +1,7 @@
+import type { MembroBanca } from './MembroBanca';
+import type { Sala } from './Sala';
+import type { Tcc } from './Tcc';
+
 export type ModalidadeBanca = 'PRESENCIAL' | 'REMOTA' | 'HIBRIDA';
 export type StatusBanca = 'SOLICITADA' | 'CONFIRMADA' | 'REALIZADA' | 'CANCELADA' | 'REAGENDADA';
 export type ResultadoBanca = 'APROVADO' | 'APROVADO_COM_RESSALVAS' | 'REPROVADO';
@@ -5,9 +9,9 @@ export type ResultadoBanca = 'APROVADO' | 'APROVADO_COM_RESSALVAS' | 'REPROVADO'
 export interface Banca {
   id: number;
   tccId: number;
-  salaId: number | null; // nulo quando a banca é remota
-  arquivoAvaliadoId: number; // PDF que vai para a banca
-  dataHoraInicio: string; // ex.: "2026-11-25T10:00:00"
+  salaId?: number;
+  arquivoAvaliadoId: number;
+  dataHoraInicio: string;
   duracaoMinutos: number;
   modalidade: ModalidadeBanca;
   linkRemoto?: string;
@@ -20,15 +24,20 @@ export interface Banca {
 
 export type NovaBanca = Omit<Banca, 'id' | 'notaFinal' | 'resultado'>;
 
-// RF11: diz se duas bancas ocupam a mesma sala em horários que se cruzam
+export interface BancaDetalhada extends Banca {
+  tcc: Tcc;
+  sala?: Sala;
+  membrosBanca: MembroBanca[];
+}
+
 export function horariosSeSobrepoem(
   a: Pick<Banca, 'dataHoraInicio' | 'duracaoMinutos'>,
   b: Pick<Banca, 'dataHoraInicio' | 'duracaoMinutos'>,
 ): boolean {
-  const inicioA = new Date(a.dataHoraInicio).getTime();
-  const fimA = inicioA + a.duracaoMinutos * 60_000;
-  const inicioB = new Date(b.dataHoraInicio).getTime();
-  const fimB = inicioB + b.duracaoMinutos * 60_000;
-  // uma começa antes da outra terminar, e vice-versa
-  return inicioA < fimB && inicioB < fimA;
+    const iniA = new Date(a.dataHoraInicio).getTime();
+    const fimA = iniA + a.duracaoMinutos * 60000;
+    const iniB = new Date(b.dataHoraInicio).getTime();
+    const fimB = iniB + b.duracaoMinutos * 60000;
+
+    return iniA < fimB && iniB < fimA;
 }
