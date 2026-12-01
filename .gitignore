@@ -1,0 +1,10 @@
+videos/
+referencia/
+*.pdf
+
+node_modules/
+dist/
+
+.vscode/
+.DS_Store
+Thumbs.db
