@@ -1,7 +1,7 @@
 export interface DisponibilidadeProfessor {
   id: number;
   professorId: number;
-  inicio: string; // data e hora, ex.: "2026-11-25T08:00:00"
+  inicio: string;
   fim: string;
 }
 

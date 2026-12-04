@@ -10,8 +10,8 @@ export type StatusTcc =
 export interface Tcc {
   id: number;
   alunoId: number;
-  orientadorId: number; // id do professor
-  coorientadorId: number | null; // opcional
+  orientadorId: number;
+  coorientadorId: number | null;
   periodoId: number;
   titulo: string;
   resumo: string;

@@ -1,4 +1,3 @@
-// Bônus (RF16)
 export interface AtaBanca {
   id: number;
   bancaId: number;

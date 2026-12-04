@@ -5,7 +5,7 @@ export interface Aluno {
   usuarioId: number;
   cursoId: number;
   matricula: string;
-  usuario?: Usuario; // vem preenchido quando a busca usa ?_expand=usuario
+  usuario?: Usuario;
 }
 
 export type NovoAluno = Omit<Aluno, 'id' | 'usuario'>;

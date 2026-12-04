@@ -1,7 +1,7 @@
 export interface PeriodoLetivo {
   id: number;
-  descricao: string; // ex.: "2026-2"
-  inicioAgendamento: string; // datas no formato "AAAA-MM-DD"
+  descricao: string;
+  inicioAgendamento: string;
   fimAgendamento: string;
   prazoEnvioPreBanca: string;
   prazoEnvioVersaoFinal: string;

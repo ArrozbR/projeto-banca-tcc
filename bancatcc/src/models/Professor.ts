@@ -8,9 +8,9 @@ export interface Professor {
   siape: string;
   titulacao: Titulacao;
   areaAtuacao: string;
-  externo: boolean; // membro de fora da instituição
+  externo: boolean;
   instituicaoOrigem?: string;
-  usuario?: Usuario; // vem preenchido quando a busca usa ?_expand=usuario
+  usuario?: Usuario;
 }
 
 export type NovoProfessor = Omit<Professor, 'id' | 'usuario'>;
