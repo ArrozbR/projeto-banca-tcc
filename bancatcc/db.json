@@ -1,73 +1,409 @@
 {
   "usuarios": [
-    { "id": 1, "nome": "Mariana Oliveira", "email": "mariana@univ.edu.br", "senha": "123", "perfil": "ALUNO", "ativo": true, "criadoEm": "2026-08-01T09:00:00" },
-    { "id": 2, "nome": "Rafael Gomes", "email": "rafael@univ.edu.br", "senha": "123", "perfil": "ALUNO", "ativo": true, "criadoEm": "2026-08-01T09:05:00" },
-    { "id": 3, "nome": "Carlos Lima", "email": "carlos@univ.edu.br", "senha": "123", "perfil": "PROFESSOR", "ativo": true, "criadoEm": "2026-07-20T10:00:00" },
-    { "id": 4, "nome": "Marta Alves", "email": "marta@univ.edu.br", "senha": "123", "perfil": "PROFESSOR", "ativo": true, "criadoEm": "2026-07-20T10:05:00" },
-    { "id": 5, "nome": "Rui Prado", "email": "rui@ufg.br", "senha": "123", "perfil": "PROFESSOR", "ativo": true, "criadoEm": "2026-07-20T10:10:00" },
-    { "id": 6, "nome": "Ana Reis", "email": "ana.reis@univ.edu.br", "senha": "123", "perfil": "PROFESSOR", "ativo": true, "criadoEm": "2026-07-20T10:15:00" },
-    { "id": 7, "nome": "Helena Costa", "email": "helena@univ.edu.br", "senha": "123", "perfil": "COORDENADOR", "ativo": true, "criadoEm": "2026-07-15T08:00:00" },
-    { "id": 8, "nome": "Lívia Martins", "email": "livia@univ.edu.br", "senha": "123", "perfil": "ALUNO", "ativo": true, "criadoEm": "2026-08-01T09:10:00" }
+    {
+      "id": 1,
+      "nome": "Pedro Blamires Cordeiro",
+      "email": "pedro.cordeiro@pucgoias.edu.br",
+      "senha": "123",
+      "perfil": "ALUNO",
+      "ativo": true,
+      "criadoEm": "2026-08-04T14:22:18"
+    },
+    {
+      "id": 2,
+      "nome": "Gabriel Pereira",
+      "email": "gabriel.pereira@pucgoias.edu.br",
+      "senha": "123",
+      "perfil": "ALUNO",
+      "ativo": true,
+      "criadoEm": "2026-08-05T09:47:03"
+    },
+    {
+      "id": 3,
+      "nome": "Adriano Faleiro",
+      "email": "adriano.faleiro@pucgoias.edu.br",
+      "senha": "123",
+      "perfil": "PROFESSOR",
+      "ativo": true,
+      "criadoEm": "2026-07-22T16:11:42"
+    },
+    {
+      "id": 4,
+      "nome": "Igor Branco",
+      "email": "igor.branco@pucgoias.edu.br",
+      "senha": "123",
+      "perfil": "PROFESSOR",
+      "ativo": true,
+      "criadoEm": "2026-07-24T10:38:19"
+    },
+    {
+      "id": 5,
+      "nome": "Felipe Ramos",
+      "email": "felipe.ramos@ifg.edu.br",
+      "senha": "123",
+      "perfil": "PROFESSOR",
+      "ativo": true,
+      "criadoEm": "2026-07-28T15:04:51"
+    },
+    {
+      "id": 6,
+      "nome": "Gabriel Rodrigues",
+      "email": "gabriel.rodrigues@pucgoias.edu.br",
+      "senha": "123",
+      "perfil": "PROFESSOR",
+      "ativo": true,
+      "criadoEm": "2026-07-29T11:27:09"
+    },
+    {
+      "id": 7,
+      "nome": "Hugo Mota",
+      "email": "hugo.mota@pucgoias.edu.br",
+      "senha": "123",
+      "perfil": "COORDENADOR",
+      "ativo": true,
+      "criadoEm": "2026-07-17T08:43:26"
+    },
+	{
+      "id": 8,
+      "nome": "Heitor Felipe",
+      "email": "heitor.felipe@pucgoias.edu.br",
+      "senha": "123",
+      "perfil": "ALUNO",
+      "ativo": true,
+      "criadoEm": "2026-08-06T19:14:55"
+    }
   ],
   "cursos": [
-    { "id": 1, "nome": "Ciência da Computação", "codigo": "CC", "coordenadorId": 7 }
+    {
+      "id": 1,
+      "nome": "Ciência da Computação",
+      "codigo": "CCO",
+      "coordenadorId": 7
+    }
   ],
   "alunos": [
-    { "id": 1, "usuarioId": 1, "cursoId": 1, "matricula": "2022001" },
-    { "id": 2, "usuarioId": 2, "cursoId": 1, "matricula": "2022002" },
-    { "id": 3, "usuarioId": 8, "cursoId": 1, "matricula": "2022003" }
+    {
+      "id": 1,
+      "usuarioId": 1,
+      "cursoId": 1,
+      "matricula": "202210482"
+    },
+    {
+      "id": 2,
+      "usuarioId": 2,
+      "cursoId": 1,
+      "matricula": "202210519"
+    },
+    {
+      "id": 3,
+      "usuarioId": 8,
+      "cursoId": 1,
+      "matricula": "202310207"
+    }
   ],
   "professores": [
-    { "id": 1, "usuarioId": 3, "siape": "1234567", "titulacao": "DOUTOR", "areaAtuacao": "Inteligência Artificial", "externo": false },
-    { "id": 2, "usuarioId": 4, "siape": "2345678", "titulacao": "DOUTOR", "areaAtuacao": "Engenharia de Software", "externo": false },
-    { "id": 3, "usuarioId": 5, "siape": "3456789", "titulacao": "DOUTOR", "areaAtuacao": "Redes de Computadores", "externo": true, "instituicaoOrigem": "UFG" },
-    { "id": 4, "usuarioId": 6, "siape": "4567890", "titulacao": "MESTRE", "areaAtuacao": "Banco de Dados", "externo": false }
+    {
+      "id": 1,
+      "usuarioId": 3,
+      "siape": "1849203",
+      "titulacao": "DOUTOR",
+      "areaAtuacao": "Visão Computacional e IA",
+      "externo": false
+    },
+    {
+      "id": 2,
+      "usuarioId": 4,
+      "siape": "2194058",
+      "titulacao": "DOUTOR",
+      "areaAtuacao": "Segurança da Informação",
+      "externo": false
+    },
+    {
+      "id": 3,
+      "usuarioId": 5,
+      "siape": "3058174",
+      "titulacao": "DOUTOR",
+      "areaAtuacao": "Redes e Sistemas Distribuídos",
+      "externo": true,
+      "instituicaoOrigem": "IFG"
+    },
+    {
+      "id": 4,
+      "usuarioId": 6,
+      "siape": "2731940",
+      "titulacao": "MESTRE",
+      "areaAtuacao": "Engenharia de Software",
+      "externo": false
+    }
   ],
   "periodos": [
-    { "id": 1, "descricao": "2026-2", "inicioAgendamento": "2026-11-23", "fimAgendamento": "2026-12-05", "prazoEnvioPreBanca": "2026-11-20", "prazoEnvioVersaoFinal": "2026-12-19" }
+    {
+      "id": 1,
+      "descricao": "2026-2",
+      "inicioAgendamento": "2026-11-23",
+      "fimAgendamento": "2026-12-18",
+      "prazoEnvioPreBanca": "2026-11-20",
+      "prazoEnvioVersaoFinal": "2026-12-19"
+    }
   ],
   "tccs": [
-    { "id": 1, "alunoId": 1, "orientadorId": 1, "coorientadorId": 4, "periodoId": 1, "titulo": "Classificação de imagens de raio-X com redes neurais convolucionais", "resumo": "Uso de redes neurais convolucionais para apoiar o diagnóstico a partir de imagens de raio-X de tórax.", "palavrasChave": "redes neurais, visão computacional, saúde", "status": "APTO_BANCA", "criadoEm": "2026-08-10T14:00:00" },
-    { "id": 2, "alunoId": 2, "orientadorId": 2, "coorientadorId": null, "periodoId": 1, "titulo": "Recomendação de disciplinas optativas", "resumo": "Sistema que recomenda disciplinas optativas a partir do histórico do aluno.", "palavrasChave": "sistemas de recomendação, educação", "status": "AGENDADO", "criadoEm": "2026-08-12T16:30:00" },
-    { "id": 3, "alunoId": 3, "orientadorId": 1, "coorientadorId": null, "periodoId": 1, "titulo": "Monitoramento da qualidade do ar com IoT", "resumo": "Rede de sensores de baixo custo para medir a qualidade do ar no campus.", "palavrasChave": "IoT, sensores, meio ambiente", "status": "EM_ANDAMENTO", "criadoEm": "2026-08-15T11:00:00" }
+    {
+      "id": 1,
+      "alunoId": 1,
+      "orientadorId": 1,
+      "coorientadorId": 4,
+      "periodoId": 1,
+      "titulo": "Controle de acesso em estacionamentos utilizando OCR para identificação de placas de veículos",
+      "resumo": "Desenvolvimento de um sistema para automação do controle de acesso em estacionamentos usando visão computacional e reconhecimento óptico de caracteres (OCR) para leitura de placas veiculares.",
+      "palavrasChave": "ocr, visão computacional, controle de acesso",
+      "status": "APTO_BANCA",
+      "criadoEm": "2026-08-14T15:28:40"
+    },
+    {
+      "id": 2,
+      "alunoId": 2,
+      "orientadorId": 2,
+      "coorientadorId": null,
+      "periodoId": 1,
+      "titulo": "Reconhecimento facial: análise experimental de robustez e limites de confiabilidade de segurança",
+      "resumo": "Análise experimental de modelos de reconhecimento facial sob diferentes condições de iluminação, oclusão e tentativas de fraude, avaliando os limites de confiabilidade em autenticação.",
+      "palavrasChave": "reconhecimento facial, biometria, segurança da informação",
+      "status": "AGENDADO",
+      "criadoEm": "2026-08-18T11:09:12"
+    },
+    {
+      "id": 3,
+      "alunoId": 3,
+      "orientadorId": 1,
+      "coorientadorId": null,
+      "periodoId": 1,
+      "titulo": "Segurança em meios de pagamento com NFC",
+      "resumo": "Estudo sobre a arquitetura, os protocolos de comunicação e os principais vetores de ataque em transações por aproximação com NFC, discutindo medidas para mitigação de falhas.",
+      "palavrasChave": "nfc, segurança da informação, meios de pagamento",
+      "status": "EM_ANDAMENTO",
+      "criadoEm": "2026-08-21T17:42:05"
+    }
   ],
   "arquivos": [
-    { "id": 1, "tccId": 1, "enviadoPorId": 1, "tipo": "PRE_BANCA", "versao": 1, "nomeOriginal": "tcc_mariana_v1.pdf", "mimeType": "application/pdf", "tamanhoBytes": 4299161, "enviadoEm": "2026-11-10T21:05:00", "status": "REJEITADO", "observacao": "Faltou o capítulo de resultados." },
-    { "id": 2, "tccId": 1, "enviadoPorId": 1, "tipo": "PRE_BANCA", "versao": 2, "nomeOriginal": "tcc_mariana_v2.pdf", "mimeType": "application/pdf", "tamanhoBytes": 5033164, "enviadoEm": "2026-11-18T10:32:00", "status": "APROVADO_ORIENTADOR", "observacao": "Ajustei a seção de resultados conforme a reunião." },
-    { "id": 3, "tccId": 2, "enviadoPorId": 2, "tipo": "PRE_BANCA", "versao": 1, "nomeOriginal": "tcc_rafael_v1.pdf", "mimeType": "application/pdf", "tamanhoBytes": 3145728, "enviadoEm": "2026-11-15T19:20:00", "status": "APROVADO_ORIENTADOR" },
-    { "id": 4, "tccId": 3, "enviadoPorId": 8, "tipo": "PRE_BANCA", "versao": 1, "nomeOriginal": "tcc_livia_v1.pdf", "mimeType": "application/pdf", "tamanhoBytes": 2621440, "enviadoEm": "2026-11-19T22:45:00", "status": "PENDENTE" }
+    {
+      "id": 1,
+      "tccId": 1,
+      "enviadoPorId": 1,
+      "tipo": "PRE_BANCA",
+      "versao": 1,
+      "nomeOriginal": "TCC_Pedro_OCR_v1.pdf",
+      "mimeType": "application/pdf",
+      "tamanhoBytes": 4183920,
+      "enviadoEm": "2026-11-11T22:17:34",
+      "status": "REJEITADO",
+      "observacao": "Faltou detalhar os testes com placas no padrão Mercosul e ajustar as referências da seção 4."
+    },
+    {
+      "id": 2,
+      "tccId": 1,
+      "enviadoPorId": 1,
+      "tipo": "PRE_BANCA",
+      "versao": 2,
+      "nomeOriginal": "TCC_Pedro_OCR_corrigido.pdf",
+      "mimeType": "application/pdf",
+      "tamanhoBytes": 4872156,
+      "enviadoEm": "2026-11-18T16:41:09",
+      "status": "APROVADO_ORIENTADOR",
+      "observacao": "Adicionei os testes com placas Mercosul e revisei a formatação das citações."
+    },
+    {
+      "id": 3,
+      "tccId": 2,
+      "enviadoPorId": 2,
+      "tipo": "PRE_BANCA",
+      "versao": 1,
+      "nomeOriginal": "monografia_gabriel_pereira.pdf",
+      "mimeType": "application/pdf",
+      "tamanhoBytes": 3291408,
+      "enviadoEm": "2026-11-16T20:13:52",
+      "status": "APROVADO_ORIENTADOR"
+    },
+    {
+      "id": 4,
+      "tccId": 3,
+      "enviadoPorId": 8,
+      "tipo": "PRE_BANCA",
+      "versao": 1,
+      "nomeOriginal": "tcc_nfc_davi_v1.pdf",
+      "mimeType": "application/pdf",
+      "tamanhoBytes": 2489114,
+      "enviadoEm": "2026-11-19T23:31:47",
+      "status": "PENDENTE",
+      "observacao": "Versão completa com os cenários de ataque analisados."
+    }
   ],
   "salas": [
-    { "id": 1, "nome": "Sala 204", "bloco": "C", "capacidade": 30, "possuiProjetor": true },
-    { "id": 2, "nome": "Sala 110", "bloco": "B", "capacidade": 40, "possuiProjetor": true },
-    { "id": 3, "nome": "Laboratório 001", "bloco": "A", "capacidade": 25, "possuiProjetor": false }
+    {
+      "id": 1,
+      "nome": "Sala 204",
+      "bloco": "C",
+      "capacidade": 30,
+      "possuiProjetor": true
+    },
+    {
+      "id": 2,
+      "nome": "Auditório B1",
+      "bloco": "B",
+      "capacidade": 45,
+      "possuiProjetor": true
+    },
+    {
+      "id": 3,
+      "nome": "Lab 02",
+      "bloco": "A",
+      "capacidade": 24,
+      "possuiProjetor": false
+    }
   ],
   "disponibilidades": [
-    { "id": 1, "professorId": 1, "inicio": "2026-12-03T08:00:00", "fim": "2026-12-03T12:00:00" },
-    { "id": 2, "professorId": 2, "inicio": "2026-12-03T08:00:00", "fim": "2026-12-03T18:00:00" },
-    { "id": 3, "professorId": 3, "inicio": "2026-12-03T09:00:00", "fim": "2026-12-03T12:00:00" }
+    {
+      "id": 1,
+      "professorId": 1,
+      "inicio": "2026-12-09T08:00:00",
+      "fim": "2026-12-09T12:00:00"
+    },
+    {
+      "id": 2,
+      "professorId": 2,
+      "inicio": "2026-12-09T08:00:00",
+      "fim": "2026-12-09T17:30:00"
+    },
+    {
+      "id": 3,
+      "professorId": 3,
+      "inicio": "2026-12-09T09:00:00",
+      "fim": "2026-12-09T12:00:00"
+    }
   ],
   "bancas": [
-    { "id": 1, "tccId": 1, "salaId": 1, "arquivoAvaliadoId": 2, "dataHoraInicio": "2026-12-03T10:00:00", "duracaoMinutos": 90, "modalidade": "PRESENCIAL", "status": "SOLICITADA", "criadoEm": "2026-11-28T15:00:00" },
-    { "id": 2, "tccId": 2, "salaId": null, "arquivoAvaliadoId": 3, "dataHoraInicio": "2026-12-02T14:00:00", "duracaoMinutos": 60, "modalidade": "REMOTA", "linkRemoto": "https://meet.google.com/abc-defg-hij", "status": "CONFIRMADA", "criadoEm": "2026-11-25T09:30:00" }
+    {
+      "id": 1,
+      "tccId": 1,
+      "salaId": 1,
+      "arquivoAvaliadoId": 2,
+      "dataHoraInicio": "2026-12-09T10:00:00",
+      "duracaoMinutos": 90,
+      "modalidade": "PRESENCIAL",
+      "status": "SOLICITADA",
+      "criadoEm": "2026-11-28T15:19:22"
+    },
+    {
+      "id": 2,
+      "tccId": 2,
+      "arquivoAvaliadoId": 3,
+      "dataHoraInicio": "2026-12-07T14:30:00",
+      "duracaoMinutos": 60,
+      "modalidade": "REMOTA",
+      "linkRemoto": "https://meet.google.com/krm-pqvx-ntb",
+      "status": "CONFIRMADA",
+      "criadoEm": "2026-11-25T10:42:17"
+    }
   ],
   "membrosBanca": [
-    { "id": 1, "bancaId": 1, "professorId": 1, "papel": "PRESIDENTE", "statusConvite": "ACEITO", "respondidoEm": "2026-11-28T15:00:00" },
-    { "id": 2, "bancaId": 1, "professorId": 2, "papel": "AVALIADOR", "statusConvite": "PENDENTE" },
-    { "id": 3, "bancaId": 1, "professorId": 3, "papel": "AVALIADOR", "statusConvite": "PENDENTE" },
-    { "id": 4, "bancaId": 1, "professorId": 4, "papel": "SUPLENTE", "statusConvite": "PENDENTE" },
-    { "id": 5, "bancaId": 2, "professorId": 2, "papel": "PRESIDENTE", "statusConvite": "ACEITO", "respondidoEm": "2026-11-25T09:30:00" },
-    { "id": 6, "bancaId": 2, "professorId": 1, "papel": "AVALIADOR", "statusConvite": "ACEITO", "respondidoEm": "2026-11-25T18:00:00" },
-    { "id": 7, "bancaId": 2, "professorId": 4, "papel": "AVALIADOR", "statusConvite": "ACEITO", "respondidoEm": "2026-11-26T08:15:00" },
-    { "id": 8, "bancaId": 2, "professorId": 3, "papel": "SUPLENTE", "statusConvite": "ACEITO", "respondidoEm": "2026-11-26T10:00:00" }
+    {
+      "id": 1,
+      "bancaId": 1,
+      "professorId": 1,
+      "papel": "PRESIDENTE",
+      "statusConvite": "ACEITO",
+      "respondidoEm": "2026-11-28T15:19:22"
+    },
+    {
+      "id": 2,
+      "bancaId": 1,
+      "professorId": 2,
+      "papel": "AVALIADOR",
+      "statusConvite": "PENDENTE"
+    },
+    {
+      "id": 3,
+      "bancaId": 1,
+      "professorId": 3,
+      "papel": "AVALIADOR",
+      "statusConvite": "PENDENTE"
+    },
+    {
+      "id": 4,
+      "bancaId": 1,
+      "professorId": 4,
+      "papel": "SUPLENTE",
+      "statusConvite": "PENDENTE"
+    },
+    {
+      "id": 5,
+      "bancaId": 2,
+      "professorId": 2,
+      "papel": "PRESIDENTE",
+      "statusConvite": "ACEITO",
+      "respondidoEm": "2026-11-25T10:42:17"
+    },
+    {
+      "id": 6,
+      "bancaId": 2,
+      "professorId": 1,
+      "papel": "AVALIADOR",
+      "statusConvite": "ACEITO",
+      "respondidoEm": "2026-11-25T19:14:08"
+    },
+    {
+      "id": 7,
+      "bancaId": 2,
+      "professorId": 4,
+      "papel": "AVALIADOR",
+      "statusConvite": "ACEITO",
+      "respondidoEm": "2026-11-26T09:27:43"
+    },
+    {
+      "id": 8,
+      "bancaId": 2,
+      "professorId": 3,
+      "papel": "SUPLENTE",
+      "statusConvite": "ACEITO",
+      "respondidoEm": "2026-11-26T14:05:31"
+    }
   ],
   "avaliacoes": [
-    { "id": 1, "membroBancaId": 5, "nota": 8.5, "parecer": "Trabalho bem estruturado. Sugiro revisar a seção de trabalhos relacionados.", "exigeCorrecoes": true, "registradaEm": "2026-12-02T15:10:00" }
+    {
+      "id": 1,
+      "membroBancaId": 5,
+      "nota": 8.5,
+      "parecer": "Excelente bateria de testes experimentais. Recomendo apenas detalhar melhor a tabela comparativa de falsos positivos antes da versão final.",
+      "exigeCorrecoes": true,
+      "registradaEm": "2026-12-03T16:22:14"
+    }
   ],
   "atas": [],
   "notificacoes": [
-    { "id": 1, "usuarioId": 1, "bancaId": null, "tipo": "ENVIO_ARQUIVO", "mensagem": "Seu orientador aprovou o PDF de pré-banca (v2).", "lida": false, "enviadaEm": "2026-11-19T14:10:00" },
-    { "id": 2, "usuarioId": 1, "bancaId": 1, "tipo": "AGENDAMENTO", "mensagem": "Sua solicitação de banca foi enviada à coordenação.", "lida": false, "enviadaEm": "2026-11-28T15:00:00" },
-    { "id": 3, "usuarioId": 4, "bancaId": 1, "tipo": "CONVITE", "mensagem": "Você foi convidada para a banca de Mariana Oliveira.", "lida": false, "enviadaEm": "2026-11-28T15:00:00" }
+    {
+      "id": 1,
+      "usuarioId": 1,
+      "tipo": "ENVIO_ARQUIVO",
+      "mensagem": "Seu orientador aprovou o PDF pré-banca (v2).",
+      "lida": false,
+      "enviadaEm": "2026-11-19T13:48:11"
+    },
+    {
+      "id": 2,
+      "usuarioId": 1,
+      "bancaId": 1,
+      "tipo": "AGENDAMENTO",
+      "mensagem": "Solicitação de banca enviada para análise da coordenação.",
+      "lida": false,
+      "enviadaEm": "2026-11-28T15:19:24"
+    },
+    {
+      "id": 3,
+      "usuarioId": 4,
+      "bancaId": 1,
+      "tipo": "CONVITE",
+      "mensagem": "Você foi convidado para participar da banca de Pedro Blamires Cordeiro.",
+      "lida": false,
+      "enviadaEm": "2026-11-28T15:19:25"
+    }
   ]
 }
